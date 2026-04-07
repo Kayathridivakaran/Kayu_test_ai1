@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayu Magic Cookies - Premium Organic Millet Cookies</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <span class="logo-icon">🌾</span>
+                <span class="logo-text">Kayu Magic</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button id="cart-toggle" class="cart-btn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Kayu Magic Cookies</h1>
+            <p class="hero-subtitle">Premium Organic Cookies Crafted from Nature's Finest Grains</p>
+            <p class="hero-description">Discover the goodness of nutritious millets in every delicious bite. Ancient grains, modern health.</p>
+            <button class="cta-button" onclick="scrollToShop()">Explore Our Collection</button>
+        </div>
+        <div class="hero-image">
+            <img src="Images/millet-coconut-cookies.png" alt="Kayu Magic Cookies" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.15);">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <h2>Our Story</h2>
+            <p>At Magic Millet, we believe that good health starts with nutritious choices. Our mission is to bring the ancient wisdom of millets to modern kitchens through delicious, organic cookies.</p>
+            <p>Each box is crafted with care, using premium ingredients and traditional recipes to ensure maximum nutrition and taste.</p>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <span class="benefit-icon">🌱</span>
+                    <h3>100% Organic</h3>
+                    <p>No artificial additives or preservatives</p>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">💪</span>
+                    <h3>Nutrient Rich</h3>
+                    <p>Packed with minerals and fiber</p>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">❤️</span>
+                    <h3>Heart Healthy</h3>
+                    <p>Low GI and cholesterol friendly</p>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">🌍</span>
+                    <h3>Sustainable</h3>
+                    <p>Eco-friendly packaging and practices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="shop">
+        <div class="shop-container">
+            <h2>Our Collection</h2>
+            <p class="shop-subtitle">Choose from 8 varieties of premium millet cookies</p>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <input type="text" id="search-input" placeholder="Search cookies..." class="search-input">
+                </div>
+                <div class="filter-group">
+                    <select id="price-filter" class="price-filter">
+                        <option value="">All Prices</option>
+                        <option value="100-120">₹100 - ₹120</option>
+                        <option value="121-140">₹121 - ₹140</option>
+                        <option value="141-175">₹141 - ₹175</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select id="sort-filter" class="sort-filter">
+                        <option value="">Recommended</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Top Rated</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="products-grid" class="products-grid">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="testimonials-container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Amazing cookies! So tasty and healthy. My family loves them!"</p>
+                    <p class="testimonial-author">- Priya Sharma</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Perfect for my diabetes management. Love that they're organic!"</p>
+                    <p class="testimonial-author">- Rajesh Kumar</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Great gift option. Quality is premium and delivery was fast!"</p>
+                    <p class="testimonial-author">- Anita Verma</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best cookies I've had. Fully satisfied with nutrition and taste."</p>
+                    <p class="testimonial-author">- Vikram Singh</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Get in Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get updates on new flavors and special offers</p>
+                    <form id="newsletter-form" class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="submit-btn">Subscribe</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Info</h3>
+                    <p>📧 Email: <a href="mailto:hello@kayumagic.com">hello@kayumagic.com</a></p>
+                    <p>📱 Phone: +91-XXXX-XXXX-XX</p>
+                    <p>📍 Location: India</p>
+                    <p>⏰ Available: Mon - Fri, 9 AM - 6 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Kayu Magic Cookies. All rights reserved. | Premium Organic Millet Cookies</p>
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Instagram</a> |
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button id="cart-close" class="close-btn">✕</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal:</span>
+                <span id="subtotal">₹0</span>
+            </div>
+            <div class="summary-row">
+                <span>Tax (18%):</span>
+                <span id="tax">₹0</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total:</span>
+                <span id="total">₹0</span>
+            </div>
+            <button id="checkout-btn" class="checkout-btn" onclick="goToCheckout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeProductModal()">✕</button>
+            <div class="modal-body" id="modal-body">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Page (Hidden by default) -->
+    <div id="checkout-page" class="checkout-page hidden">
+        <div class="checkout-container">
+            <button class="back-btn" onclick="backToShop()">← Back to Shop</button>
+            <h2>Checkout</h2>
+
+            <div class="checkout-grid">
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div id="checkout-items" class="checkout-items">
+                        <!-- Items will be listed here -->
+                    </div>
+                    <div class="checkout-total">
+                        <div class="total-row">
+                            <span>Subtotal:</span>
+                            <span id="checkout-subtotal">₹0</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Tax (18%):</span>
+                            <span id="checkout-tax">₹0</span>
+                        </div>
+                        <div class="total-row final">
+                            <span>Total Amount:</span>
+                            <span id="checkout-total-amount">₹0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Checkout Form -->
+                <div class="checkout-form-section">
+                    <form id="checkout-form" class="checkout-form">
+                        <h3>Shipping Details</h3>
+                        <div class="form-group">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Shipping Address</label>
+                            <textarea id="address" name="address" rows="3" required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pincode">Pincode</label>
+                                <input type="text" id="pincode" name="pincode" required>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 2rem;">Payment Details</h3>
+                        <div class="form-group">
+                            <label for="cardname">Cardholder Name</label>
+                            <input type="text" id="cardname" name="cardname" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cardnumber">Card Number</label>
+                            <input type="text" id="cardnumber" name="cardnumber" placeholder="1234 5678 9012 3456" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiry">Expiry Date</label>
+                                <input type="text" id="expiry" name="expiry" placeholder="MM/YY" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="payment-btn">Complete Payment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Confirmation Page (Hidden by default) -->
+    <div id="confirmation-page" class="confirmation-page hidden">
+        <div class="confirmation-container">
+            <div class="confirmation-content">
+                <div class="success-icon">✓</div>
+                <h2>Order Confirmed!</h2>
+                <p class="confirmation-message">Thank you for your order. Your delicious Magic Millet Cookies are being prepared!</p>
+
+                <div class="order-details">
+                    <h3>Order Details</h3>
+                    <div id="confirmation-items" class="confirmation-items">
+                        <!-- Items will be listed here -->
+                    </div>
+                    <div class="confirmation-total">
+                        <p><strong>Total Amount:</strong> <span id="confirmation-amount">₹0</span></p>
+                        <p><strong>Order ID:</strong> <span id="order-id">ORD-000000</span></p>
+                    </div>
+                </div>
+
+                <div class="delivery-info">
+                    <h3>Delivery Information</h3>
+                    <p><strong>Estimated Delivery:</strong> 3-5 Business Days</p>
+                    <p id="confirmation-address"></p>
+                </div>
+
+                <p class="confirmation-footer">A confirmation email has been sent to your email address.</p>
+                <button class="continue-btn" onclick="continueShopping()">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay for modals -->
+    <div id="overlay" class="overlay" onclick="closeAllModals()"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

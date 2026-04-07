@@ -1,0 +1,212 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Ragi Cookies",
+      "variantType": "Finger Millet",
+      "price": 120,
+      "originalPrice": 135,
+      "description": "Delicious finger millet cookies rich in calcium and iron",
+      "image": "Images/ragi-cookies-3.jpg",
+      "nutrition": {
+        "calories": 95,
+        "protein": "2.5g",
+        "fiber": "1.2g",
+        "minerals": "High in Calcium, Iron"
+      },
+      "benefits": [
+        "Rich source of calcium for strong bones",
+        "High iron content prevents anemia",
+        "Low glycemic index - good for diabetes",
+        "Natural energy boost"
+      ],
+      "ingredients": ["Ragi flour", "Organic butter", "Jaggery", "Eggs", "Cardamom", "Vanilla"],
+      "rating": 4.8,
+      "reviews": 127,
+      "inStock": true,
+      "badges": ["Bestseller", "High Iron"]
+    },
+    {
+      "id": 2,
+      "name": "Jowar Cookies",
+      "variantType": "Sorghum",
+      "price": 125,
+      "originalPrice": 140,
+      "description": "Wholesome sorghum cookies packed with antioxidants",
+      "image": "Images/millet-coconut-cookies.png",
+      "nutrition": {
+        "calories": 98,
+        "protein": "2.8g",
+        "fiber": "1.4g",
+        "minerals": "Rich in Antioxidants"
+      },
+      "benefits": [
+        "Excellent source of antioxidants",
+        "Gluten-free alternative",
+        "Reduces cholesterol levels",
+        "Good digestive health"
+      ],
+      "ingredients": ["Jowar flour", "Coconut oil", "Honey", "Eggs", "Cinnamon", "Almond"],
+      "rating": 4.7,
+      "reviews": 94,
+      "inStock": true,
+      "badges": ["Gluten-Free", "Antioxidant Rich"]
+    },
+    {
+      "id": 3,
+      "name": "Bajra Cookies",
+      "variantType": "Pearl Millet",
+      "price": 115,
+      "originalPrice": 130,
+      "description": "Nutritious pearl millet cookies loaded with magnesium",
+      "image": "Images/Finger-millet-cookies.jpg",
+      "nutrition": {
+        "calories": 92,
+        "protein": "2.2g",
+        "fiber": "1.1g",
+        "minerals": "Rich in Magnesium"
+      },
+      "benefits": [
+        "High magnesium for muscle health",
+        "Supports bone development",
+        "Low fat content",
+        "Ideal for weight management"
+      ],
+      "ingredients": ["Bajra flour", "Ghee", "Jaggery", "Eggs", "Ginger", "Sesame"],
+      "rating": 4.6,
+      "reviews": 78,
+      "inStock": true,
+      "badges": ["Low Fat", "Magnesium Rich"]
+    },
+    {
+      "id": 4,
+      "name": "Horsetail Millet Cookies",
+      "variantType": "Horsetail Millet",
+      "price": 130,
+      "originalPrice": 150,
+      "description": "Premium horsetail millet cookies with exceptional nutritional value",
+      "image": "Images/image4_ee64fe4c-b3bd-4da4-afc3-7d7497c9c776.webp",
+      "nutrition": {
+        "calories": 100,
+        "protein": "3.0g",
+        "fiber": "1.5g",
+        "minerals": "Natural Silica, Phosphorus"
+      },
+      "benefits": [
+        "Natural silica for hair and skin",
+        "Strengthens connective tissues",
+        "Rich in phosphorus",
+        "Boosts immune system"
+      ],
+      "ingredients": ["Horsetail flour", "Organic butter", "Honey", "Eggs", "Lemon", "Coconut"],
+      "rating": 4.9,
+      "reviews": 52,
+      "inStock": true,
+      "badges": ["Premium", "Beauty Benefits"]
+    },
+    {
+      "id": 5,
+      "name": "Foxtail Millet Cookies",
+      "variantType": "Foxtail Millet",
+      "price": 135,
+      "originalPrice": 155,
+      "description": "Delightful foxtail millet cookies with high vitamin content",
+      "image": "Images/image4_ee64fe4c-b3bd-4da4-afc3-7d7497c9c776 (1).webp",
+      "nutrition": {
+        "calories": 101,
+        "protein": "2.9g",
+        "fiber": "1.6g",
+        "minerals": "B-vitamins, Zinc"
+      },
+      "benefits": [
+        "Rich in B-vitamins for energy",
+        "Zinc for immune health",
+        "Helps regulate blood sugar",
+        "Perfect for vegans"
+      ],
+      "ingredients": ["Foxtail flour", "Coconut oil", "Maple syrup", "Eggs", "Vanilla", "Almonds"],
+      "rating": 4.7,
+      "reviews": 64,
+      "inStock": true,
+      "badges": ["Vegan-Friendly", "Energy Boost"]
+    },
+    {
+      "id": 6,
+      "name": "Kodo Millet Cookies",
+      "variantType": "Kodo Millet",
+      "price": 110,
+      "originalPrice": 125,
+      "description": "Tasty kodo millet cookies - nature's superfood in every bite",
+      "image": "Images/ragi-cookies-3.jpg",
+      "nutrition": {
+        "calories": 88,
+        "protein": "2.1g",
+        "fiber": "0.9g",
+        "minerals": "Copper, Manganese"
+      },
+      "benefits": [
+        "Good source of copper for metabolism",
+        "Manganese aids bone health",
+        "Budget-friendly superfood",
+        "Great for digestion"
+      ],
+      "ingredients": ["Kodo flour", "Ghee", "Brown sugar", "Eggs", "Nutmeg", "Dates"],
+      "rating": 4.5,
+      "reviews": 41,
+      "inStock": true,
+      "badges": ["Budget-Friendly", "Superfood"]
+    },
+    {
+      "id": 7,
+      "name": "Brown Top Millet Cookies",
+      "variantType": "Brown Top Millet",
+      "price": 140,
+      "originalPrice": 160,
+      "description": "Exotic brown top millet cookies with premium ingredients",
+      "image": "Images/Finger-millet-cookies.jpg",
+      "nutrition": {
+        "calories": 103,
+        "protein": "3.1g",
+        "fiber": "1.7g",
+        "minerals": "Chromium, Iron"
+      },
+      "benefits": [
+        "Chromium aids diabetes management",
+        "Natural blood sugar regulator",
+        "High protein content",
+        "Excellent for muscle building"
+      ],
+      "ingredients": ["Brown top flour", "Organic butter", "Honey", "Eggs", "Cumin", "Sesame"],
+      "rating": 4.8,
+      "reviews": 38,
+      "inStock": true,
+      "badges": ["High Protein", "Premium"]
+    },
+    {
+      "id": 8,
+      "name": "Premium Mixed Millet Deluxe",
+      "variantType": "All Mixed Millets",
+      "price": 175,
+      "originalPrice": 199,
+      "description": "Ultimate superfood blend - all millets combined in one delicious box",
+      "image": "Images/millet-coconut-cookies.png",
+      "nutrition": {
+        "calories": 102,
+        "protein": "3.2g",
+        "fiber": "2.0g",
+        "minerals": "Complete Mineral Profile"
+      },
+      "benefits": [
+        "Complete nutritional profile",
+        "All healing properties combined",
+        "Perfect gift for health enthusiasts",
+        "Premium presentation"
+      ],
+      "ingredients": ["All millet flours blend", "Organic butter", "Honey", "Eggs", "All spices", "Mixed nuts"],
+      "rating": 4.9,
+      "reviews": 189,
+      "inStock": true,
+      "badges": ["Best Seller", "Premium Gift", "All Benefits"]
+    }
+  ]
+}
